@@ -1,0 +1,18 @@
+# Local secrets and Cloudflare development variables
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Local exports and private backups
+/backups/
+/backup/
+*backup*.json
+*.bak
+*.backup
+
+# Local tooling and operating system files
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db
